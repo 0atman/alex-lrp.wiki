@@ -1,5 +1,6 @@
-# Character
-* Name (string)
-* Reputation (integer)
-* Money (integer)
-
+```
+Character:
+ - Name (string)
+ - reputation (integer)
+ - money (integer)
+```
