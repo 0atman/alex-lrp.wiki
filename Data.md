@@ -1,4 +1,4 @@
-yaml
+```yaml
 Character:
  - Name (string)
  - reputation (integer)
