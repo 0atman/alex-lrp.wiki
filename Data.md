@@ -1,16 +1,18 @@
 ```yaml
 Character:
  - Name (string)
- - reputation (integer)
- - money (integer)
- - notes (string)
+ - Player (string)
+ - Reputation (integer)
+ - Money (integer)
+ - Notes (string)
 ```
 
 For example,
 
 ```yaml
 Character:
-  name: "Drassilis "Disaster" Deagen"
+  name: "Drassilis 'Disaster' Deagen"
+  player: "Tris"
   reputation: -100
   money: 1
   notes: "GMs should note that both the character and the player are constantly cheating"
